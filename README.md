@@ -1,154 +1,40 @@
-# 🔥 Chef's Pride Restaurant Website
+# Chef's Pride Restaurant Website
 
-**Premium restaurant website for Chef's Pride Restaurant, Chagga Street, Dar es Salaam**
+Responsive static restaurant site for Chef's Pride in Dar es Salaam. The website includes the restaurant menu, cart, WhatsApp order handoff, location and contact details.
 
----
+## Deploy
 
-## 🚀 Quick Start
+This is a static site with no build step or server runtime. Upload the contents of this directory to any static host (Netlify, Cloudflare Pages, GitHub Pages, or a web host). Keep `index.html`, `css/`, `js/`, and `assets/` together.
 
-1. Unzip the folder
-2. Open `index.html` in any modern browser
-3. That's it — no build tools, no dependencies, no server required!
+For local preview, run `python3 -m http.server 8000` from this directory and open `http://localhost:8000`. Opening the HTML file directly also works, but an HTTP server is closer to the hosted environment.
 
----
+`_headers` contains Netlify-compatible security and cache headers. Other hosts can use the equivalent settings in their control panel.
 
-## 📁 Project Structure
+## Before publishing
 
+- Confirm the WhatsApp number `255698741459` in `index.html` and `js/app.js`. It must be the restaurant's active number in international format.
+- Confirm the address, opening hours, email address and all menu prices. These are currently site content and are not fed from an authoritative back office.
+- Replace any unavailable social links with verified business profiles.
+- Confirm the restaurant has rights to use all supplied photos. Photos are bundled locally under `assets/images/`; several dead source URLs from the previous version were replaced with available food photos.
+
+## What this site does
+
+- Displays menu categories, item descriptions and prices in TZS.
+- Keeps a cart in browser memory while the current page is open.
+- Builds an order message and opens WhatsApp for the customer to send it.
+- Uses local image files so menu and hero photography do not depend on Unsplash at runtime. Google Fonts remain an optional external request; system fallbacks are defined in CSS.
+
+## Operational limits
+
+This is a static marketing and ordering front end, not a restaurant management system. It has no server-side order persistence, payment processing, customer accounts, inventory control, admin menu editor, delivery tracking, or order monitoring. Orders are only received if the customer completes the WhatsApp handoff.
+
+## Structure
+
+```text
+index.html
+css/style.css
+js/app.js
+assets/images/
+_headers
+README.md
 ```
-chefs-pride/
-├── index.html          ← Main HTML page
-├── css/
-│   └── style.css       ← All styles (glassmorphism, animations, responsive)
-├── js/
-│   └── app.js          ← All JavaScript (menu data, cart, interactions)
-└── README.md
-```
-
----
-
-## ✅ Checklist Before Going Live
-
-### 1. Update Your WhatsApp Number
-Search for `255XXXXXXXXX` in these files and replace with your actual number:
-- `index.html` (3 places)
-- `js/app.js` (1 place)
-
-Example: `+255 712 345 678` → use `255712345678` (no spaces or +)
-
-### 2. Update Contact Details
-In `index.html`, find the footer section and update:
-- Phone number
-- Email address
-- Opening hours (if different)
-
-### 3. Deploy Options
-
-**Free Hosting:**
-- [Netlify](https://netlify.com) — drag & drop the folder, instant live URL
-- [Vercel](https://vercel.com) — same, free tier
-- [GitHub Pages](https://pages.github.com) — free with GitHub account
-
-**Paid (Professional):**
-- Any cPanel hosting → upload via File Manager
-- Your own VPS with Nginx
-
----
-
-## 🍽️ Menu Items Included
-
-### Shawarma Joint (from your photos)
-- Shawarma Chicken — TZS 7,000
-- Shawarma Chicken (Plate) — TZS 15,000
-- Shawarma Beef — TZS 7,000
-- Shawarma Beef (Plate) — TZS 15,000
-- Roasted Chicken Full — TZS 20,000
-- Roasted Chicken Half — TZS 10,000
-- Falafel (6 Pcs) — TZS 5,000
-
-### Chef's Pride BBQ (from your photos)
-All 15 items including Sekela, White Chicken, Skewers, Chang, 
-Boneless Chicken, Mutton, Beef Shashliky, Fish Fillet, Grill Chicken,
-Wings, Firigisi, Prawns, King Fish, Mzuzu Bananas, Morocco
-
-### Additional Cuisines
-- 🍝 Italian (5 items)
-- 🍛 Chinese & Indian (6 items)
-- 🦞 Seafood (5 items)
-- 🥗 Salads (3 items)
-- 🍲 Starters & Soups (4 items)
-- 🍟 Snacks (4 items)
-
----
-
-## 💡 How to Add More Menu Items
-
-In `js/app.js`, find the `MENU_DATA` object and add to any category:
-
-```javascript
-{
-  id: "unique-id",           // Must be unique
-  name: "Dish Name",
-  price: 12000,              // In TZS (no commas)
-  desc: "Description here",
-  img: "https://images.unsplash.com/photo-XXXXXX?w=600&q=80&fit=crop",
-  badge: "New",              // Or null for no badge
-  heat: 2                    // 0=mild, 1=low, 2=medium, 3=spicy
-}
-```
-
-For images, you can use:
-- Unsplash (free): https://unsplash.com — copy image URL
-- Your own photos: put them in `/assets/` folder and reference as `assets/yourphoto.jpg`
-
----
-
-## 🎨 Customization
-
-### Change Colors
-In `css/style.css`, edit the `:root` variables:
-```css
-:root {
-  --fire: #FF4D00;    /* Primary red-orange */
-  --ember: #FF8C00;   /* Secondary orange */
-  --gold: #FFB800;    /* Accent gold */
-}
-```
-
-### Change WhatsApp Number
-In `js/app.js` line ~280:
-```javascript
-window.open(`https://wa.me/255712345678?text=${encoded}`, '_blank');
-```
-
----
-
-## 📱 Features
-
-- ✅ Fully responsive (mobile, tablet, desktop)
-- ✅ Custom cursor with glow effect (desktop)
-- ✅ Infinite food carousel (auto-scrolling)
-- ✅ Category-based menu with skeleton loading
-- ✅ Add to cart with fly animation
-- ✅ Cart sidebar with quantity controls
-- ✅ WhatsApp checkout (auto-formats order message)
-- ✅ Scroll-triggered reveal animations
-- ✅ Parallax hero background
-- ✅ Magnetic buttons
-- ✅ Glassmorphism UI
-- ✅ Bento grid cuisine showcase
-- ✅ Heat indicator (🌶️ level)
-- ✅ No frameworks, pure HTML/CSS/JS
-
----
-
-## 🛠️ Tech Stack
-
-- Pure HTML5 / CSS3 / Vanilla JavaScript (ES6+)
-- Google Fonts (Playfair Display, DM Sans, Bebas Neue)
-- Unsplash for food photography
-- Web Animations API for cart fly effect
-- IntersectionObserver API for scroll reveals
-
----
-
-*Chef's Pride Restaurant — Made with 🔥 in Dar es Salaam, Tanzania*

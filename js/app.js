@@ -8,73 +8,73 @@
 
 const IMG = {
   // Hero & story
-  hero:       'https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=1920&q=80&fit=crop&auto=format',
-  kitchen:    'https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&q=80&fit=crop',
-  dining:     'https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=700&q=80&fit=crop',
+  hero:       'assets/images/photo-1555939594-58d7cb561ad1.jpg',
+  kitchen:    'assets/images/photo-1555396273-367ea4eb4db5.jpg',
+  dining:     'assets/images/photo-1414235077428-338989a2e8c0.jpg',
   // Shawarma
-  sw_chicken: 'https://images.unsplash.com/photo-1561050501-a570d18b84e8?w=600&q=80&fit=crop',
-  sw_plate:   'https://images.unsplash.com/photo-1529006557810-274b9b2fc783?w=600&q=80&fit=crop',
-  sw_beef:    'https://images.unsplash.com/photo-1586190848861-99aa4a171e90?w=600&q=80&fit=crop',
-  sw_beefp:   'https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=600&q=80&fit=crop',
-  sw_roasted: 'https://images.unsplash.com/photo-1598103442097-8b74394b95c8?w=600&q=80&fit=crop',
-  sw_half:    'https://images.unsplash.com/photo-1518492104633-130d0cc84637?w=600&q=80&fit=crop',
-  sw_falafel: 'https://images.unsplash.com/photo-1590846406792-0adc7f938f1d?w=600&q=80&fit=crop',
+  sw_chicken: 'assets/images/photo-1529006557810-274b9b2fc783.jpg',
+  sw_plate:   'assets/images/photo-1529006557810-274b9b2fc783.jpg',
+  sw_beef:    'assets/images/photo-1586190848861-99aa4a171e90.jpg',
+  sw_beefp:   'assets/images/photo-1565299624946-b28f40a0ae38.jpg',
+  sw_roasted: 'assets/images/photo-1544025162-d76694265947.jpg',
+  sw_half:    'assets/images/photo-1518492104633-130d0cc84637.jpg',
+  sw_falafel: 'assets/images/photo-1590846406792-0adc7f938f1d.jpg',
   // BBQ
-  bbq_sekela: 'https://images.unsplash.com/photo-1544025162-d76694265947?w=600&q=80&fit=crop',
-  bbq_white:  'https://images.unsplash.com/photo-1604909052743-cd1de4de5562?w=600&q=80&fit=crop',
-  bbq_skewer: 'https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=600&q=80&fit=crop',
-  bbq_chang:  'https://images.unsplash.com/photo-1529193591184-b1d58069ecdd?w=600&q=80&fit=crop',
-  bbq_boneless:'https://images.unsplash.com/photo-1448043552756-e747b7a2b2b8?w=600&q=80&fit=crop',
-  bbq_mutton: 'https://images.unsplash.com/photo-1544025162-d76694265947?w=600&q=80&fit=crop&sat=-20',
-  bbq_shash:  'https://images.unsplash.com/photo-1558030006-450675393462?w=600&q=80&fit=crop',
-  bbq_fish:   'https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?w=600&q=80&fit=crop',
-  bbq_grill:  'https://images.unsplash.com/photo-1432139509613-5c4255815697?w=600&q=80&fit=crop',
-  bbq_wings:  'https://images.unsplash.com/photo-1527477396000-e27163b481c2?w=600&q=80&fit=crop',
-  bbq_gib:    'https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=600&q=80&fit=crop',
-  bbq_prawns: 'https://images.unsplash.com/photo-1565680018434-b513d5e5fd47?w=600&q=80&fit=crop',
-  bbq_kfish:  'https://images.unsplash.com/photo-1510130387422-82bed34b37e9?w=600&q=80&fit=crop',
-  bbq_banana: 'https://images.unsplash.com/photo-1571771894821-ce9b6c11b08e?w=600&q=80&fit=crop',
-  bbq_morocco:'https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=600&q=80&fit=crop',
+  bbq_sekela: 'assets/images/photo-1544025162-d76694265947.jpg',
+  bbq_white:  'assets/images/photo-1555939594-58d7cb561ad1.jpg',
+  bbq_skewer: 'assets/images/photo-1555939594-58d7cb561ad1.jpg',
+  bbq_chang:  'assets/images/photo-1529193591184-b1d58069ecdd.jpg',
+  bbq_boneless:'assets/images/photo-1448043552756-e747b7a2b2b8.jpg',
+  bbq_mutton: 'assets/images/photo-1544025162-d76694265947.jpg',
+  bbq_shash:  'assets/images/photo-1558030006-450675393462.jpg',
+  bbq_fish:   'assets/images/photo-1519708227418-c8fd9a32b7a2.jpg',
+  bbq_grill:  'assets/images/photo-1432139509613-5c4255815697.jpg',
+  bbq_wings:  'assets/images/photo-1527477396000-e27163b481c2.jpg',
+  bbq_gib:    'assets/images/photo-1546069901-ba9599a7e63c.jpg',
+  bbq_prawns: 'assets/images/photo-1565680018434-b513d5e5fd47.jpg',
+  bbq_kfish:  'assets/images/photo-1510130387422-82bed34b37e9.jpg',
+  bbq_banana: 'assets/images/photo-1571771894821-ce9b6c11b08e.jpg',
+  bbq_morocco:'assets/images/photo-1504674900247-0877df9cc836.jpg',
   // Italian
-  it_carb:    'https://images.unsplash.com/photo-1612874742237-6526221588e3?w=600&q=80&fit=crop',
-  it_pizza:   'https://images.unsplash.com/photo-1574071318508-1cdbab80d002?w=600&q=80&fit=crop',
-  it_seafood: 'https://images.unsplash.com/photo-1563379926898-05f4575a45d8?w=600&q=80&fit=crop',
-  it_chkparm: 'https://images.unsplash.com/photo-1615348968624-1e61c38c1c91?w=600&q=80&fit=crop',
-  it_tira:    'https://images.unsplash.com/photo-1571877227200-a0d98ea607e9?w=600&q=80&fit=crop',
+  it_carb:    'assets/images/photo-1612874742237-6526221588e3.jpg',
+  it_pizza:   'assets/images/photo-1574071318508-1cdbab80d002.jpg',
+  it_seafood: 'assets/images/photo-1563379926898-05f4575a45d8.jpg',
+  it_chkparm: 'assets/images/photo-1565299624946-b28f40a0ae38.jpg',
+  it_tira:    'assets/images/photo-1571877227200-a0d98ea607e9.jpg',
   // Chinese/Indian
-  ci_butter:  'https://images.unsplash.com/photo-1588166524941-3bf61a9c41db?w=600&q=80&fit=crop',
-  ci_biryani: 'https://images.unsplash.com/photo-1563379091339-03246963d668?w=600&q=80&fit=crop',
-  ci_kungpao: 'https://images.unsplash.com/photo-1562967914-608f82629710?w=600&q=80&fit=crop',
-  ci_frice:   'https://images.unsplash.com/photo-1603133872878-684f208fb84b?w=600&q=80&fit=crop',
-  ci_paneer:  'https://images.unsplash.com/photo-1585937421612-70a008356fbe?w=600&q=80&fit=crop',
-  ci_chow:    'https://images.unsplash.com/photo-1569050467447-ce54b3bbc37d?w=600&q=80&fit=crop',
+  ci_butter:  'assets/images/photo-1588166524941-3bf61a9c41db.jpg',
+  ci_biryani: 'assets/images/photo-1603133872878-684f208fb84b.jpg',
+  ci_kungpao: 'assets/images/photo-1562967914-608f82629710.jpg',
+  ci_frice:   'assets/images/photo-1603133872878-684f208fb84b.jpg',
+  ci_paneer:  'assets/images/photo-1585937421612-70a008356fbe.jpg',
+  ci_chow:    'assets/images/photo-1569050467447-ce54b3bbc37d.jpg',
   // Seafood
-  sf_lobster: 'https://images.unsplash.com/photo-1559737558-2f5a35f4523b?w=600&q=80&fit=crop',
-  sf_coconut: 'https://images.unsplash.com/photo-1626509653291-18d9a934b9db?w=600&q=80&fit=crop',
-  sf_calam:   'https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?w=600&q=80&fit=crop',
-  sf_bass:    'https://images.unsplash.com/photo-1551218808-94e220e084d2?w=600&q=80&fit=crop',
-  sf_platter: 'https://images.unsplash.com/photo-1565680018434-b513d5e5fd47?w=600&q=80&fit=crop',
+  sf_lobster: 'assets/images/photo-1559737558-2f5a35f4523b.jpg',
+  sf_coconut: 'assets/images/photo-1626509653291-18d9a934b9db.jpg',
+  sf_calam:   'assets/images/photo-1599487488170-d11ec9c172f0.jpg',
+  sf_bass:    'assets/images/photo-1551218808-94e220e084d2.jpg',
+  sf_platter: 'assets/images/photo-1565680018434-b513d5e5fd47.jpg',
   // Salads
-  sal_caesar: 'https://images.unsplash.com/photo-1512852939750-1305098529bf?w=600&q=80&fit=crop',
-  sal_prawn:  'https://images.unsplash.com/photo-1540420773420-3366772f4999?w=600&q=80&fit=crop',
-  sal_greek:  'https://images.unsplash.com/photo-1534777367038-9404f45b869a?w=600&q=80&fit=crop',
+  sal_caesar: 'assets/images/photo-1512852939750-1305098529bf.jpg',
+  sal_prawn:  'assets/images/photo-1540420773420-3366772f4999.jpg',
+  sal_greek:  'assets/images/photo-1534777367038-9404f45b869a.jpg',
   // Starters
-  st_tomato:  'https://images.unsplash.com/photo-1547592180-85f173990554?w=600&q=80&fit=crop',
-  st_chicken: 'https://images.unsplash.com/photo-1547592166-23ac45744acd?w=600&q=80&fit=crop',
-  st_samosa:  'https://images.unsplash.com/photo-1601050690597-df0568f70950?w=600&q=80&fit=crop',
-  st_brusch:  'https://images.unsplash.com/photo-1572695157366-5e585ab2b69f?w=600&q=80&fit=crop',
+  st_tomato:  'assets/images/photo-1547592180-85f173990554.jpg',
+  st_chicken: 'assets/images/photo-1547592166-23ac45744acd.jpg',
+  st_samosa:  'assets/images/photo-1601050690597-df0568f70950.jpg',
+  st_brusch:  'assets/images/photo-1572695157366-5e585ab2b69f.jpg',
   // Snacks
-  sn_fries:   'https://images.unsplash.com/photo-1573080496219-bb080dd4f877?w=600&q=80&fit=crop',
-  sn_onion:   'https://images.unsplash.com/photo-1598215747591-12c9d5b2a1fb?w=600&q=80&fit=crop',
-  sn_popcorn: 'https://images.unsplash.com/photo-1562967914-608f82629710?w=600&q=80&fit=crop',
-  sn_mozz:    'https://images.unsplash.com/photo-1548340748-6d2b7d7da280?w=600&q=80&fit=crop',
+  sn_fries:   'assets/images/photo-1573080496219-bb080dd4f877.jpg',
+  sn_onion:   'assets/images/photo-1573080496219-bb080dd4f877.jpg',
+  sn_popcorn: 'assets/images/photo-1562967914-608f82629710.jpg',
+  sn_mozz:    'assets/images/photo-1548340748-6d2b7d7da280.jpg',
 };
 
 // ── MENU DATA ──────────────────────────────────────────────────────────────
 
 const MENU = {
   shawarma: {
-    label: 'Shawarma Joint', icon: '🌯',
+    label: 'Shawarma Joint', icon: 'SW',
     items: [
       { id:'sw1', name:'Shawarma Chicken', price:7000, desc:'Tender marinated chicken in soft flatbread with garlic sauce, pickles & veggies', img:IMG.sw_chicken, badge:'Fan Fave', heat:2 },
       { id:'sw2', name:'Shawarma Chicken (Plate)', price:15000, desc:'Full plate with seasoned rice, fresh salad, hummus & garlic sauce', img:IMG.sw_plate, badge:null, heat:2 },
@@ -86,7 +86,7 @@ const MENU = {
     ]
   },
   bbq: {
-    label: "Chef's Pride BBQ", icon: '🔥',
+    label: "Chef's Pride BBQ", icon: 'BBQ',
     items: [
       { id:'bbq1', name:'BBQ Sekela Indian Style (Half)', price:9000, desc:'Chicken sekela marinated in vibrant Indian spices, flame-grilled to smoky perfection', img:IMG.bbq_sekela, badge:'Spicy', heat:3 },
       { id:'bbq2', name:'BBQ White Chicken (Half)', price:9000, desc:'Yogurt-marinated chicken with mild spices, grilled until charred & irresistible', img:IMG.bbq_white, badge:null, heat:1 },
@@ -106,7 +106,7 @@ const MENU = {
     ]
   },
   italian: {
-    label: 'Italian Cuisine', icon: '🍝',
+    label: 'Italian Cuisine', icon: 'IT',
     items: [
       { id:'it1', name:'Spaghetti Carbonara', price:18000, desc:'Al dente pasta with creamy egg sauce, crispy pancetta, Pecorino Romano & black pepper', img:IMG.it_carb, badge:'Classic', heat:1 },
       { id:'it2', name:'Margherita Pizza', price:16000, desc:'Thin-crust pizza with San Marzano tomato, fresh mozzarella & basil', img:IMG.it_pizza, badge:'Bestseller', heat:0 },
@@ -116,7 +116,7 @@ const MENU = {
     ]
   },
   chinese_indian: {
-    label: 'Chinese & Indian', icon: '🍛',
+    label: 'Chinese & Indian', icon: 'CI',
     items: [
       { id:'ci1', name:'Butter Chicken', price:18000, desc:'Tender chicken in rich creamy tomato-butter sauce — north India classic', img:IMG.ci_butter, badge:'Bestseller', heat:2 },
       { id:'ci2', name:'Biryani (Chicken)', price:16000, desc:'Fragrant basmati layered with spiced chicken, caramelized onions & saffron', img:IMG.ci_biryani, badge:'Signature', heat:2 },
@@ -127,7 +127,7 @@ const MENU = {
     ]
   },
   seafood: {
-    label: 'Sea Foods', icon: '🦞',
+    label: 'Sea Foods', icon: 'SF',
     items: [
       { id:'sf1', name:'Grilled Lobster Thermidor', price:65000, desc:'Half lobster with cognac cream sauce, Gruyère & fresh herbs, grilled golden', img:IMG.sf_lobster, badge:'Luxury', heat:1 },
       { id:'sf2', name:'Coconut Prawn Curry', price:24000, desc:'Jumbo prawns in rich East African coconut curry with lemongrass & kaffir lime', img:IMG.sf_coconut, badge:'Local Twist', heat:2 },
@@ -137,7 +137,7 @@ const MENU = {
     ]
   },
   salad: {
-    label: 'Salads', icon: '🥗',
+    label: 'Salads', icon: 'SA',
     items: [
       { id:'sal1', name:'Caesar Salad', price:9000, desc:'Crisp romaine, house Caesar dressing, shaved Parmesan & croutons', img:IMG.sal_caesar, badge:'Classic', heat:0 },
       { id:'sal2', name:'Tropical Prawn Salad', price:14000, desc:'Grilled prawns on mixed greens, mango, avocado & passionfruit dressing', img:IMG.sal_prawn, badge:'Signature', heat:0 },
@@ -145,7 +145,7 @@ const MENU = {
     ]
   },
   starters: {
-    label: 'Starters & Soups', icon: '🍲',
+    label: 'Starters & Soups', icon: 'ST',
     items: [
       { id:'st1', name:'Soup ya Nyanya (Tomato)', price:7000, desc:'Velvety Tanzanian spiced tomato soup with coconut cream & coriander', img:IMG.st_tomato, badge:'Local', heat:1 },
       { id:'st2', name:'Chicken Noodle Soup', price:9000, desc:'Slow-simmered chicken broth with tender noodles, vegetables & herbs', img:IMG.st_chicken, badge:'Comfort', heat:0 },
@@ -154,7 +154,7 @@ const MENU = {
     ]
   },
   snacks: {
-    label: 'Snacks', icon: '🍟',
+    label: 'Snacks', icon: 'SN',
     items: [
       { id:'sn1', name:'Loaded Fries', price:9000, desc:'Crispy fries loaded with melted cheese, jalapeños, sour cream & chives', img:IMG.sn_fries, badge:'Loaded', heat:2 },
       { id:'sn2', name:'Onion Rings', price:6000, desc:'Beer-battered onion rings, golden crispy with smoky paprika ranch dip', img:IMG.sn_onion, badge:null, heat:0 },
@@ -258,7 +258,7 @@ function buildFeaturedMega() {
     findItem('bbq3'), findItem('ci1'), findItem('sf1'), findItem('it2'),
     findItem('bbq12'), findItem('ci2'), findItem('bbq9'), findItem('sf2')
   ].filter(Boolean);
-  let html = `<div class="mega-head"><span class="mega-head-title">✨ Today's Highlights</span><a href="#featured" class="mega-see-all">View all →</a></div><div class="mega-grid">`;
+  let html = `<div class="mega-head"><span class="mega-head-title"> Today's Highlights</span><a href="#featured" class="mega-see-all">View all →</a></div><div class="mega-grid">`;
   topItems.slice(0,6).forEach(it => {
     html += `<div class="mpcard" onclick="goToMenu('${it.id}')">
       <img class="mpcard-img" src="${it.img}" alt="${it.name}" loading="lazy">
@@ -272,7 +272,7 @@ function buildFeaturedMega() {
 function buildMenuMega() {
   const el = $('#megaMenu');
   if (!el) return;
-  let html = `<div class="mega-head"><span class="mega-head-title">📋 All Categories</span><a href="#menu" class="mega-see-all">Full menu →</a></div><div class="mega-cat-grid">`;
+  let html = `<div class="mega-head"><span class="mega-head-title"> All Categories</span><a href="#menu" class="mega-see-all">Full menu →</a></div><div class="mega-cat-grid">`;
   Object.entries(MENU).forEach(([key, cat]) => {
     html += `<a class="mcat" href="#menu" onclick="switchCategory('${key}')"><span class="mcat-icon">${cat.icon}</span><span class="mcat-name">${cat.label.split(' ')[0]}</span></a>`;
   });
@@ -280,7 +280,7 @@ function buildMenuMega() {
   // Most popular items
   const pop = [findItem('bbq10'), findItem('sw3'), findItem('sn1'), findItem('st3')].filter(Boolean);
   html += `<div style="margin-top:1rem;padding-top:1rem;border-top:1px solid rgba(255,200,100,0.1);">
-    <div style="font-size:0.65rem;letter-spacing:0.2em;text-transform:uppercase;color:rgba(255,200,100,0.5);margin-bottom:0.7rem;">🔥 Popular Right Now</div>
+    <div style="font-size:0.65rem;letter-spacing:0.2em;text-transform:uppercase;color:rgba(255,200,100,0.5);margin-bottom:0.7rem;"> Popular Right Now</div>
     <div class="mega-grid">`;
   pop.forEach(it => {
     html += `<div class="mpcard" onclick="goToMenu('${it.id}')">
@@ -303,7 +303,7 @@ function buildCuisinesMega() {
     { key:'shawarma', img:IMG.sw_chicken, feat:'Shawarma Chicken' },
     { key:'salad', img:IMG.sal_prawn, feat:'Tropical Prawn Salad' },
   ];
-  let html = `<div class="mega-head"><span class="mega-head-title">🌍 World Cuisines</span><a href="#cuisines" class="mega-see-all">Explore →</a></div><div class="mega-grid c3">`;
+  let html = `<div class="mega-head"><span class="mega-head-title"> World Cuisines</span><a href="#cuisines" class="mega-see-all">Explore →</a></div><div class="mega-grid c3">`;
   showcases.forEach(s => {
     const cat = MENU[s.key];
     html += `<div class="mpcard" onclick="switchCategory('${s.key}')">
@@ -463,7 +463,7 @@ function buildReviews() {
       <div class="review-text">"${r.text}"</div>
       <div class="review-author">
         <div class="review-avatar">${r.name[0]}</div>
-        <div><div class="review-name">${r.name}</div><div class="review-loc">📍 ${r.loc}</div></div>
+        <div><div class="review-name">${r.name}</div><div class="review-loc"> ${r.loc}</div></div>
       </div>`;
     frag.appendChild(div);
   });
@@ -478,7 +478,7 @@ function addToCart(item, btn) {
   const c = cartEl.getBoundingClientRect();
   const dot = document.createElement('div');
   dot.className = 'fly-dot';
-  dot.textContent = '🍽️';
+  dot.setAttribute('aria-hidden', 'true');
   dot.style.cssText = `left:${b.left+b.width/2}px;top:${b.top+b.height/2}px;`;
   document.body.appendChild(dot);
   const dx = c.left + c.width/2 - (b.left + b.width/2);
@@ -523,7 +523,7 @@ function renderCartItems() {
   const body = $('#cartBody');
   if (!body) return;
   if (!cart.length) {
-    body.innerHTML = `<div class="cart-empty-state"><div class="ei">🛒</div><p>Your cart is empty.<br>Explore our menu and add your favourites!</p></div>`;
+    body.innerHTML = `<div class="cart-empty-state"><div class="ei" aria-hidden="true">Your basket</div><p>Your cart is empty.<br>Explore our menu and add your favourites!</p></div>`;
     return;
   }
   const frag = document.createDocumentFragment();
@@ -554,7 +554,7 @@ function initCart() {
   $('.cart-overlay')?.addEventListener('click', closeCart);
   $('#checkoutBtn')?.addEventListener('click', () => {
     if (!cart.length) {
-      alert('🛒 Your cart is empty! Add some delicious items first.');
+      alert('Your cart is empty. Add an item before checkout.');
       return;
     }
     const total = cart.reduce((s,c) => s+c.price*c.qty, 0);
@@ -562,19 +562,19 @@ function initCart() {
     const time = now.toLocaleTimeString('en-TZ', { hour: '2-digit', minute: '2-digit' });
     const date = now.toLocaleDateString('en-TZ', { weekday: 'short', day: 'numeric', month: 'short' });
 
-    let msg = `🔥 *CHEF'S PRIDE RESTAURANT*%0A`;
-    msg += `📍 Chagga Street, Dar es Salaam%0A`;
-    msg += `🕐 ${date} at ${time}%0A`;
+    let msg = `*CHEF'S PRIDE RESTAURANT*%0A`;
+    msg += `Chagga Street, Dar es Salaam%0A`;
+    msg += `${date} at ${time}%0A`;
     msg += `──────────────────────────%0A%0A`;
-    msg += `🛒 *ORDER DETAILS:*%0A%0A`;
+    msg += `*ORDER DETAILS:*%0A%0A`;
     cart.forEach((i, idx) => {
       msg += `${idx + 1}. *${i.name}*%0A`;
       msg += `   Qty: ${i.qty}  ×  ${fmt(i.price)}  =  *${fmt(i.price * i.qty)}*%0A%0A`;
     });
     msg += `──────────────────────────%0A`;
-    msg += `💰 *TOTAL: ${fmt(total)}*%0A`;
+    msg += `*TOTAL: ${fmt(total)}*%0A`;
     msg += `──────────────────────────%0A%0A`;
-    msg += `Please confirm my order and advise on delivery or collection. Asante sana! 🙏`;
+    msg += `Please confirm my order and advise on delivery or collection. Asante sana.`;
 
     const url = `https://wa.me/${WA_NUMBER}?text=${msg}`;
     window.open(url, '_blank');
@@ -649,5 +649,5 @@ document.addEventListener('DOMContentLoaded', () => {
   new MutationObserver(() => setTimeout(reObserve, 50))
     .observe($('#bentoGrid') || document.body, { childList: true });
 
-  console.log('%c🔥 Chef\'s Pride loaded — fast & optimized!', 'color:#FFB800;font-weight:bold;font-size:14px');
+  console.log('%cChef\'s Pride loaded.', 'color:#FFB800;font-weight:bold;font-size:14px');
 });
